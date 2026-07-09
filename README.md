@@ -126,8 +126,8 @@ Aplikasi photobooth virtual berbasis web yang membantu pengguna mengabadikan mom
 
 **Stack:** `JavaScript` `HTML` `CSS` `Python`
 
-[![Repo](https://github.com/rofiqsyf/PhotoIn-Photobooth)
-[![Demo]([https://img.shields.io/badge/Live%20Demo-00D4AA?style=flat-square&logo=vercel&logoColor=black](https://photoin-nu.vercel.app/))](#)
+[![Repo](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github)](https://github.com/rofiqsyf/PhotoIn-Photobooth)
+[![Demo](https://img.shields.io/badge/Live%20Demo-00D4AA?style=flat-square&logo=vercel&logoColor=black)](https://photoin-nu.vercel.app/)
 
 </td>
 
