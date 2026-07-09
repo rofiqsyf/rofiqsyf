@@ -119,15 +119,15 @@ Saya menulis kode yang bersih, skalabel, dan performan. Dari komponen React yang
 
 <td width="50%">
 
-### 🧠 BijakBelanja
-> *AI-powered personal finance & anti-impulsive buying assistant*
+### 🧠 PhotoIn [Photobooth Website]
+> *Ambil foto langsung dari browser — pilih frame aesthetic favorit kamu, langsung download & share ke sosmed.*
 
-Aplikasi keuangan personal berbasis AI yang membantu pengguna membuat keputusan belanja yang lebih bijak. Dilengkapi analisis pola pengeluaran, notifikasi real-time, dan dashboard insight yang cantik.
+Aplikasi photobooth virtual berbasis web yang membantu pengguna mengabadikan momen secara estetik di mana saja. Dilengkapi dengan beragam pilihan frame kekinian, akses praktis langsung dari browser tanpa instalasi, dan antarmuka pengguna yang cantik.
 
-**Stack:** `React` `Next.js` `TypeScript` `Tailwind`
+**Stack:** `JavaScript` `HTML` `CSS` `Python`
 
-[![Repo](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github)](https://github.com/rofiqsyf/BijakBelanja)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00D4AA?style=flat-square&logo=vercel&logoColor=black)](#)
+[![Repo](https://github.com/rofiqsyf/PhotoIn-Photobooth)
+[![Demo]([https://img.shields.io/badge/Live%20Demo-00D4AA?style=flat-square&logo=vercel&logoColor=black](https://photoin-nu.vercel.app/))](#)
 
 </td>
 
