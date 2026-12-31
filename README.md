@@ -151,7 +151,7 @@ Saya menulis kode yang bersih, skalabel, dan performan. Dari komponen React yang
 
 <br/>
 
-<details>
+<details open>
 <summary><b>📂 Expand Detailed Stack Badges by Category</b></summary>
 <br/>
 
@@ -275,7 +275,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 
 ---
 
-<details>
+<details open>
 <summary><b>🧊 3D Isometric Contribution Calendar (Auto-Generated)</b></summary>
 <br/>
 
@@ -291,7 +291,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 
 ---
 
-<details>
+<details open>
 <summary><b>🏆 Achievements & GitHub Trophies</b></summary>
 <br/>
 
@@ -307,7 +307,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 
 </details>
 
-<details>
+<details open>
 <summary><b>🧭 Roadmap & Currently Learning</b></summary>
 <br/>
 
@@ -339,7 +339,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 
 </details>
 
-<details>
+<details open>
 <summary><b>💡 Design & Engineering Philosophy</b></summary>
 <br/>
 
