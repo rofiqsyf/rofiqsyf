@@ -36,15 +36,7 @@
 
 <table>
 <tr>
-<td width="35%" align="center" valign="middle">
-
-<!-- VTUBER ANIME MASCOT AVATAR -->
-<img src="./assets/vtuber-avatar.jpg" width="240" style="border-radius: 16px; border: 2px solid #00D4AA; box-shadow: 0 8px 24px rgba(0, 212, 170, 0.15);" alt="Rofiq VTuber Avatar" />
-<br/>
-<img src="https://img.shields.io/badge/%E2%97%8F%20LIVE%20%C2%B7%20CODING-00D4AA?style=flat-square&labelColor=0D1117" alt="Live Status" style="margin-top: 8px; border-radius: 4px; border: 1px solid #00D4AA;" />
-
-</td>
-<td width="65%" valign="top">
+<td width="58%" valign="top">
 
 ```ts
 const rofiq = {
