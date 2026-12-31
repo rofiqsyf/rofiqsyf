@@ -24,21 +24,19 @@
 <br/><br/>
 
 <!-- SOCIAL & CONTACT BADGES -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rofiq-syaifurrohman)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rofiqsyf)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://portofoliorofiq.vercel.app/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rofiqsyaifurrohman@gmail.com)
+<a href="https://linkedin.com/in/rofiq-syaifurrohman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTEuODFjMC0uODM1LS4wMTYtMS45MS0xLjE2NS0xLjkxLTEuMTY1IDAtMS4zNDMuOTEtMS4zNDMgMS44NTF2NS41NjloLTMuNTU0VjloMy40MTJ2MS41NjFoLjA0OGMuNDc1LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAzIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjIgMi4wNjIgMCAwIDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxIDEgMi4wNjMgMi4wNjV6bTEuNzgxIDEzLjAxOUgzLjU1NVY5aDMuNTYzdjExLjQ1MnpNMjIuMjI1IDBIMi43NzFDMS4yNCAwIDAgMS4yMDggMCAyLjY5N3YxOC42MDZDMCAyMi43OTIgMS4yNCAyNCAyLjc3MSAyNGgxOS40NTRDMjMuNzU4IDI0IDI0IDIyLjc5MiAyNCAyMS4zMDNWMi42OTdDMjQgMS4yMDggMjIuNzU4IDAgMjIuMjI1IDB6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/rofiqsyf"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://portofoliorofiq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfolio" /></a>
+<a href="mailto:rofiqsyaifurrohman@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
-<br/>
+<br/><br/>
 
 <!-- PROFILE METRICS -->
 <img src="https://komarev.com/ghpvc/?username=rofiqsyf&color=00d4aa&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 &nbsp;
-<a href="https://github.com/rofiqsyf?tab=followers">
-  <img src="https://img.shields.io/github/followers/rofiqsyf?color=00d4aa&style=flat-square&logo=github&label=FOLLOWERS" alt="GitHub Followers" />
-</a>
+<a href="https://github.com/rofiqsyf?tab=followers"><img src="https://img.shields.io/github/followers/rofiqsyf?color=00d4aa&style=flat-square&logo=github&label=FOLLOWERS" alt="GitHub Followers" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-0f3460?style=flat-square&logo=sparkles&logoColor=00d4aa" alt="Open to Work" />
+<img src="https://img.shields.io/badge/STATUS-%E2%9C%A6%20OPEN%20TO%20WORK-00d4aa?style=flat-square&labelColor=0f3460" alt="Open to Work" />
 
 </div>
 
@@ -151,16 +149,14 @@ Saya menulis kode yang bersih, skalabel, dan performan. Dari komponen React yang
 
 <br/>
 
-<details open>
-<summary><b>📂 Expand Detailed Stack Badges by Category</b></summary>
-<br/>
-
 <div align="center">
+
+### ◈ Detailed Stack by Category
 
 **Frontend Engineering**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -170,11 +166,11 @@ Saya menulis kode yang bersih, skalabel, dan performan. Dari komponen React yang
 **Design & Visual**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&labelColor=FF61F6)
+![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&labelColor=31A8FF)
+![Illustrator](https://img.shields.io/badge/Illustrator-330000?style=for-the-badge&labelColor=FF9A00)
+![After Effects](https://img.shields.io/badge/After_Effects-00005B?style=for-the-badge&labelColor=9999FF)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-00005B?style=for-the-badge&labelColor=EA77FF)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 
 **DevOps & Workflow**
@@ -185,8 +181,6 @@ Saya menulis kode yang bersih, skalabel, dan performan. Dari komponen React yang
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
-
-</details>
 
 ---
 
@@ -275,9 +269,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 
 ---
 
-<details open>
-<summary><b>🧊 3D Isometric Contribution Calendar (Auto-Generated)</b></summary>
-<br/>
+## `> contribution_calendar --3d`
 
 <div align="center">
   <picture>
@@ -287,13 +279,9 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
   </picture>
 </div>
 
-</details>
-
 ---
 
-<details open>
-<summary><b>🏆 Achievements & GitHub Trophies</b></summary>
-<br/>
+## `> achievements --trophies`
 
 <div align="center">
   <a href="https://github.com/rofiqsyf">
@@ -305,11 +293,9 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
   </a>
 </div>
 
-</details>
+---
 
-<details open>
-<summary><b>🧭 Roadmap & Currently Learning</b></summary>
-<br/>
+## `> currently_learning`
 
 <table width="100%">
 <tr>
@@ -337,11 +323,9 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 </tr>
 </table>
 
-</details>
+---
 
-<details open>
-<summary><b>💡 Design & Engineering Philosophy</b></summary>
-<br/>
+## `> design_philosophy`
 
 ```text
 ┌─────────────────────────────────────────────────────────────────┐
@@ -355,8 +339,6 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
-</details>
 
 ---
 
@@ -374,7 +356,7 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 </td>
 <td align="center" width="25%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rofiq-syaifurrohman)
+<a href="https://linkedin.com/in/rofiq-syaifurrohman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTEuODFjMC0uODM1LS4wMTYtMS45MS0xLjE2NS0xLjkxLTEuMTY1IDAtMS4zNDMuOTEtMS4zNDMgMS44NTF2NS41NjloLTMuNTU0VjloMy40MTJ2MS41NjFoLjA0OGMuNDc1LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAzIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjIgMi4wNjIgMCAwIDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxIDEgMi4wNjMgMi4wNjV6bTEuNzgxIDEzLjAxOUgzLjU1NVY5aDMuNTYzdjExLjQ1MnpNMjIuMjI1IDBIMi43NzFDMS4yNCAwIDAgMS4yMDggMCAyLjY5N3YxOC42MDZDMCAyMi43OTIgMS4yNCAyNCAyLjc3MSAyNGgxOS40NTRDMjMuNzU4IDI0IDI0IDIyLjc5MiAyNCAyMS4zMDNWMi42OTdDMjQgMS4yMDggMjIuNzU4IDAgMjIuMjI1IDB6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn" /></a>
 <br/><sub>rofiq-syaifurrohman</sub>
 
 </td>
@@ -409,9 +391,9 @@ Portofolio digital yang dirancang dari nol dengan pendekatan *storytelling-drive
 <!-- FOOTER BANNER (DARK / LIGHT) -->
 <a href="https://github.com/rofiqsyf">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,50:0f3460,100:0d1117&height=120&section=footer&text=Let%27s%20build%20something%20remarkable.&fontSize=18&fontColor=c9d1d9&animation=twinkling&fontAlignY=65" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e6f7f5,50:0f3460,100:00897b&height=120&section=footer&text=Let%27s%20build%20something%20remarkable.&fontSize=18&fontColor=ffffff&animation=twinkling&fontAlignY=65" />
-    <img width="100%" alt="Footer Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,50:0f3460,100:0d1117&height=120&section=footer&text=Let%27s%20build%20something%20remarkable.&fontSize=18&fontColor=c9d1d9&animation=twinkling&fontAlignY=65" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img width="100%" alt="Footer Banner" src="./assets/footer-dark.svg" />
   </picture>
 </a>
 
