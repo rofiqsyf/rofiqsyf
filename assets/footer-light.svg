@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130" role="img" aria-label="Let's build something remarkable.">
+  <defs>
+    <linearGradient id="fBgLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b4a0" />
+      <stop offset="50%" stop-color="#006d77" />
+      <stop offset="100%" stop-color="#0f3460" />
+    </linearGradient>
+    <linearGradient id="fWaveLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#e0f7f4" stop-opacity="0.16" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="130" rx="16" fill="url(#fBgLight)" />
+  <path fill="url(#fWaveLight)" d="M0,45 Q300,15 600,45 T1200,35 L1200,0 L0,0 Z">
+    <animate attributeName="d" dur="11s" repeatCount="indefinite"
+      values="M0,45 Q300,15 600,45 T1200,35 L1200,0 L0,0 Z;
+              M0,30 Q300,65 600,28 T1200,50 L1200,0 L0,0 Z;
+              M0,45 Q300,15 600,45 T1200,35 L1200,0 L0,0 Z" />
+  </path>
+  <text x="600" y="76" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.8">
+    Let's build something remarkable.
+  </text>
+</svg>
