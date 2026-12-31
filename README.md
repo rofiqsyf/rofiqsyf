@@ -78,22 +78,23 @@ Open To     : Freelance · Collaboration · Full-time Opportunities
 <td width="36%" align="center" valign="middle">
 
   <!-- ================================================================= -->
-  <!--  ANIMATED AVATAR SLOT                                             -->
-  <!--  Ganti file `./assets/avatar-placeholder.svg` atau ubah path di   -->
-  <!--  bawah ke aset milikmu sendiri (.gif / .webp / animated .svg)     -->
+  <!--  VTUBER LIVE STREAM ANIMATED AVATAR                               -->
+  <!--  Tersedia dalam format .gif (default) & .webp di folder ./assets/ -->
   <!-- ================================================================= -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-placeholder.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/avatar-placeholder.svg" />
-    <img
-      src="./assets/avatar-placeholder.svg"
-      alt="Animated Avatar Slot"
-      width="260"
-    />
-  </picture>
+  <a href="https://github.com/rofiqsyf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/vtuber-avatar.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/vtuber-avatar.gif" />
+      <img
+        src="./assets/vtuber-avatar.gif"
+        alt="VTuber Live Coding Avatar"
+        width="270"
+      />
+    </picture>
+  </a>
 
   <br/>
-  <sub><strong>🎧 Avatar Slot</strong> — <code>./assets/avatar-placeholder.svg</code></sub>
+  <sub><strong>🟢 LIVE CODING COMPANION</strong> — <code>@rofiqsyf</code></sub>
 
 </td>
 </tr>
