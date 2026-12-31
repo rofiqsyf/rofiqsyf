@@ -6,9 +6,9 @@
 <!-- ===================================================================== -->
 <a href="https://github.com/rofiqsyf">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f3460,100:00d4aa&height=260&section=header&text=ROFIQ%20SYAIFURROHMAN&fontSize=40&fontColor=00d4aa&animation=fadeIn&fontAlignY=37&desc=UI%2FUX%20Architect%20%E2%80%A2%20Graphic%20Designer%20%E2%80%A2%20Software%20Engineer&descSize=16&descAlignY=57&descColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00897b,55:0f3460,100:e6f7f5&height=260&section=header&text=ROFIQ%20SYAIFURROHMAN&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=UI%2FUX%20Architect%20%E2%80%A2%20Graphic%20Designer%20%E2%80%A2%20Software%20Engineer&descSize=16&descAlignY=57&descColor=e6f7f5" />
-    <img width="100%" alt="Rofiq Syaifurrohman Header Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f3460,100:00d4aa&height=260&section=header&text=ROFIQ%20SYAIFURROHMAN&fontSize=40&fontColor=00d4aa&animation=fadeIn&fontAlignY=37&desc=UI%2FUX%20Architect%20%E2%80%A2%20Graphic%20Designer%20%E2%80%A2%20Software%20Engineer&descSize=16&descAlignY=57&descColor=c9d1d9" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img width="100%" alt="Rofiq Syaifurrohman Header Banner" src="./assets/header-dark.svg" />
   </picture>
 </a>
 
